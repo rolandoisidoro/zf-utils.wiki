@@ -4,13 +4,8 @@
 
 ## Utilities
 
-### Bootstrap notify view helper
-
-> Bootstrap Notify helps to turn standard bootstrap alerts into "growl" like notifications.
-
-[http://bootstrap-notify.remabledesigns.com/](http://bootstrap-notify.remabledesigns.com/)
-
-The `Bootstrap notify view helper` extends [Zend's FlashMessenger view helper](https://docs.zendframework.com/zend-mvc-plugin-flashmessenger/flash-messenger-view-helper/) in order to render "growl" like notifications on your application.
+* [Bootstrap notify view helper](https://github.com/rolandoisidoro/zf-utils/wiki/Bootstrap-notify-view-helper);
+* ... more to come
 
 ## Requirements
 
@@ -19,6 +14,10 @@ The `Bootstrap notify view helper` extends [Zend's FlashMessenger view helper](h
 | PHP  | >=5.4   |
 | zendframework/zend-mvc-plugin-flashmessenger | >= 1.1 |
 
+In order for the Bootstrap Notify view helper to work, you're required to get the plugin's `js`.
+
 ## Installation
 
-Simply run `composer require rolandoisidoro/zf-utils` on your ZF application root folder.
+Run `composer require rolandoisidoro/zf-utils` on your ZF application root folder and active the `ZFUtils` module on your ZF application.
+
+Check the [Bootstrap notify view helper wiki page](https://github.com/rolandoisidoro/zf-utils/wiki/Bootstrap-notify-view-helper) for additional installation instructions.
