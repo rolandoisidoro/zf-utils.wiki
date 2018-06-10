@@ -67,7 +67,7 @@ Call the `View Helper` where you want the notifications to show up:
 <?= $this->bootstrapNotify()->render('error'); ?>
 ```
 
-# Demo
+## Demo
 
 With default Bootstrap 4 styles in place this is what the `view helper` notifications will look like:
 
