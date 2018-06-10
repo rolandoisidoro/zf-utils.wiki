@@ -30,3 +30,13 @@ If you want to use a file outside the `public` application folder, just use the 
 If you want to use FontAwesome's solid style call:
 
 `$this->fileInfo('somefile.txt.', false, 'fas');`
+
+## Demo
+
+Example of file info with **regular** FontAwesome style:
+
+![File info view helper demo with regular styles](https://raw.githubusercontent.com/wiki/rolandoisidoro/zf-utils/img/file-info/file-info-far.png)
+
+Example of file info with **solid** FontAwesome style:
+
+![File info view helper demo with solid styles](https://raw.githubusercontent.com/wiki/rolandoisidoro/zf-utils/img/file-info/file-info-fas.png)
