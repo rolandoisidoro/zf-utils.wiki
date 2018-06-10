@@ -9,8 +9,8 @@ The `Bootstrap notify view helper` extends [Zend's FlashMessenger view helper](h
 ## Installation
 
 Download `bootstrap-notify.min.js` into your `public/js` folder:
-* BS3 - From the original developer's repository @ https://github.com/mouse0270/bootstrap-notify/releases;
-* BS4 - There's a pending pull request to add BS4 support, in the meantime you can get it from https://github.com/jasonsperske/bootstrap-notify/tree/bs-4.0-support.
+* Bootstrap3 - From the original developer's repository @ https://github.com/mouse0270/bootstrap-notify/releases;
+* Bootstrap4 - There's a pending pull request to add BS4 support, in the meantime you can get it from https://github.com/jasonsperske/bootstrap-notify/tree/bs-4.0-support.
 
 ## Configuration
 
@@ -66,3 +66,9 @@ Call the `View Helper` where you want the notifications to show up:
 <?= $this->bootstrapNotify()->render('default'); ?>
 <?= $this->bootstrapNotify()->render('error'); ?>
 ```
+
+## Demo
+
+With default Bootstrap 4 styles in place this is what the `view helper` notifications will look like:
+
+![Bootstrap Notifiy view helper demo](https://raw.githubusercontent.com/wiki/rolandoisidoro/zf-utils/img/bootstrap-notify/boostrap-notify.png)
