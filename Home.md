@@ -5,6 +5,7 @@
 ## Utilities
 
 * [Bootstrap notify view helper](https://github.com/rolandoisidoro/zf-utils/wiki/Bootstrap-notify-view-helper);
+* [File info view helper](https://github.com/rolandoisidoro/zf-utils/wiki/File-info-view-helper);
 * ... more to come
 
 ## Requirements
