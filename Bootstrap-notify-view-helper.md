@@ -15,7 +15,7 @@ Download `bootstrap-notify.min.js` into your `public/js` folder:
 ## Configuration
 
 ZFUtils includes a default configuration for Bootstrap Notify's behaviour, if you want to customize it, just create an array as follow in one of your own application module's configuration and make sure it's loaded after ZFUtils, so your configuration overrides the default one:
-```
+```php
   'zfutils' => [
     'bootstrap_notify' => [
       'options'  => [
@@ -32,7 +32,7 @@ For reference:
 ## Usage
 
 In your controllers add messages using the `flashMessenger` controller plugin, ex.:
-```
+```php
 public function loginAction()
 {
     (...)
@@ -48,7 +48,7 @@ public function loginAction()
 
 
 Load Bootstrap Notify's JS in your `layout.phtml` or some `views` if you only want to use it on a few selected `actions`, ex.:
-```
+```php
 <!-- Scripts -->
 <?= $this->headScript()
          ->prependFile($this->basePath('js/bootstrap-notify.min.js'))
@@ -58,7 +58,7 @@ Load Bootstrap Notify's JS in your `layout.phtml` or some `views` if you only wa
 ```
 
 Call the `View Helper` where you want the notifications to show up:
-```
+```php
 <?php // Notifications ?>
 <?= $this->bootstrapNotify()->render('success'); ?>
 <?= $this->bootstrapNotify()->render('info'); ?>
